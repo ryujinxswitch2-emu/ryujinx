@@ -3,7 +3,7 @@
 High-accuracy **Nintendo Switch** emulator helper and **LDN / Vulkan** profile suite for **Ryujinx Avalonia**—covering owned-title room filtering, docked Amiibo emulation, multi-threaded shader compilation, and Nintendo Classics audio renderer checks.
 
 <p align="center">
-<img width="1280" height="1338" alt="images1" src="https://github.com/user-attachments/assets/a2b1b6f1-139d-475b-ab85-13f820b79543" />
+<img width="200" height="200" alt="images1" src="https://github.com/user-attachments/assets/a2b1b6f1-139d-475b-ab85-13f820b79543" />
 <img width="1200" height="675" alt="images2" src="https://github.com/user-attachments/assets/96949326-d84c-40c5-9f30-13063eebc300" />
 
 
