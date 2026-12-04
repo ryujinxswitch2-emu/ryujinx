@@ -1,0 +1,7 @@
+{
+  "graphicsBackend": "Vulkan",
+  "shaderCache": true,
+  "ldnHidePrivate": true,
+  "ldnHideInProgress": true,
+  "dockedMode": true
+}
